@@ -1,0 +1,12 @@
+<div class="note-panel">
+  <button class="create-btn text-preset-4" (click)="onCreateNote()">+ Create New Note</button>
+  <div class="note" *ngFor="let note of notes" 
+       [class.selected]="note.id === selectedNoteId" 
+       (click)="selectNote(note.id)">
+    <span class="text-preset-3 neutral-950">{{ note.title }}</span>
+    <div class="tags text-preset-6">
+      <span *ngFor="let tag of note.tags">{{ tag }}</span>
+    </div>
+    <small class="neutral-700 text-preset-6">{{ note.date }}</small>
+  </div>
+</div>

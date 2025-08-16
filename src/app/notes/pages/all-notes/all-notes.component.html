@@ -1,0 +1,31 @@
+<div class="app-layout">
+  <app-sidebar></app-sidebar>
+
+  <div class="content">
+    <app-header (search)="onSearch($event)"></app-header>
+    
+    <div class="notes-layout">
+      <app-panel 
+        [notes]="filteredNotes" 
+        [selectedNoteId]="selectedNoteId"
+        (noteSelected)="onSelectNote($event)"
+        (createNote)="onCreateNote()">
+      </app-panel>
+
+      <app-form 
+        [(title)]="selectedNote.title"
+        [(tags)]="selectedNote.tags"
+        [(content)]="selectedNote.content"
+        [(lastEdited)]="selectedNote.lastEdited"
+        (save)="onSaveNote()"
+        (cancel)="onCancelEdit()">
+      </app-form>
+
+      <app-actions
+        *ngIf="selectedNote.title != ''"
+        (archive)="onArchiveNote()"
+        (delete)="onDeleteNote()">
+      </app-actions>
+    </div>
+  </div>
+</div>

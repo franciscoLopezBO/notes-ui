@@ -1,0 +1,53 @@
+/* Text Preset 1 - Inter Bold */
+.text-preset-1 {
+  font-family: 'Inter', sans-serif;
+  font-weight: bold;
+  font-size: 24px;
+  line-height: 120%;
+  letter-spacing: -0.5px;
+}
+
+/* Text Preset 2 - Inter Bold */
+.text-preset-2 {
+  font-family: 'Inter', sans-serif;
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: -0.5px;
+}
+
+/* Text Preset 3 - Inter Semi Bold */
+.text-preset-3 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 120%;
+  letter-spacing: -0.3px;
+}
+
+/* Text Preset 4 - Inter Medium */
+.text-preset-4 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 120%;
+  letter-spacing: -0.2px;
+}
+
+/* Text Preset 5 - Inter Regular */
+.text-preset-5 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 120%;
+  letter-spacing: -0.2px;
+}
+
+/* Text Preset 6 - Inter Regular */
+.text-preset-6 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 120%;
+  letter-spacing: -0.2px;
+}

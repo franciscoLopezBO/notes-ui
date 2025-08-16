@@ -1,0 +1,13 @@
+<div class="notes-header">
+  <span class="title text-preset-1 neutral-950">All Notes</span>
+  <div>
+    <input 
+        class="search text-preset-5"
+        type="text" 
+        placeholder="Search by title, content, or tags..." 
+        [(ngModel)]="searchQuery" 
+        (input)="onSearch()"
+    />
+    <button class="settings-btn"><img [src]="settingIconUrl" alt="Settings" /></button>
+  </div>
+</div>

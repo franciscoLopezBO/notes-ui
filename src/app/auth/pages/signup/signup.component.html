@@ -1,0 +1,13 @@
+<div class="content">
+  <app-form
+    isSignup
+    title="Create Your Account"
+    subtitle="Sign up to start organizing your notes and boost your productivity."
+    submitLabel="Sign up"
+    footerText="Already have an account?"
+    footerActionLabel="Login"
+    (formSubmit)="onSignup($event)"
+    (googleLogin)="onGoogleLogin()"
+    (footerAction)="onLoginRedirect()">
+  </app-form>
+</div>

@@ -1,0 +1,24 @@
+<div class="sidebar">
+  <div class="logo">
+    <img [src]="notesIconUrl" alt="Logo" class="logo-img" />
+  </div>
+
+  <nav class="nav-links">
+    <a *ngFor="let item of mainMenu" class="nav-item" [routerLink]="item.route">
+      <img [src]="item.icon" alt="{{item.label}} icon" class="icon-img" />
+      <span>{{ item.label }}</span>
+    </a>
+  </nav>
+
+  <hr class="divider" />
+
+  <div class="tags">
+    <span class="section-title">Tags</span>
+    <div class="tag-list">
+      <a *ngFor="let tag of tags" class="tag-item" (click)="getNotesByTag(tag)">
+        <img [src]="tagIconUrl" alt="tag icon" class="icon-img" />
+        <span>{{ tag.name }}</span>
+      </a>
+    </div>
+  </div>
+</div>

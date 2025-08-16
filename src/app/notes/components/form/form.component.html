@@ -1,0 +1,32 @@
+<div class="note-form">
+    <input class="title text-preset-1 neutral-950" type="text" [value]="title" #titleInput
+        (input)="onTitleInput(titleInput.value)" placeholder="Enter a title..." />
+
+    <div class="note-details">
+        <div class="input">
+            <img [src]="tagIconUrl" alt="Tags" />
+            <label class="text-preset-5 neutral-700">Tags:</label>
+            <input class="text-preset-5 neutral-400" type="text" [value]="tags.join(', ')" #tagsInput (input)="onTagsInput(tagsInput.value)"
+                placeholder="Add tags separated by commas" />
+        </div>
+
+        <div class="input">
+            <img [src]="clockIconUrl" alt="Last Edited" />
+            <label class="text-preset-5 neutral-700">Last Edited:</label>
+            <input class="text-preset-5 neutral-400" type="text" [value]="lastEdited" #lastEdited (input)="onLastEditedInput(lastEdited.value)"
+                placeholder="Not yet saved" />
+        </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <textarea [value]="content" #contentInput (input)="onContentInput(contentInput.value)"
+        placeholder="Start typing your note here…"></textarea>
+
+    <div class="divider"></div>
+
+    <div class="form-actions">
+        <button class="text-preset-4" (click)="onSave()">Save Note</button>
+        <button class="text-preset-4 neutral-600" (click)="onCancel()">Cancel</button>
+    </div>
+</div>

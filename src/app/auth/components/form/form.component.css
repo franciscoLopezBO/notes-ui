@@ -1,0 +1,143 @@
+.auth-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 540px;
+  max-height: 646px;
+  margin: auto;
+  text-align: center;
+  padding: 48px 12px;
+
+  .logo img {
+    height: 36px;
+    margin-bottom: 0.5rem;
+  }
+
+  form {
+    text-align: left;
+    max-width: 444px;
+    margin: 0px auto;
+    margin-top: 40px;
+
+    .form-group {
+      margin-bottom: 1rem;
+      position: relative;
+
+      label {
+        margin-bottom: 0.5rem;
+        display: block;
+      }
+
+      input {
+        width: 422px;
+        max-width: 422px;
+        padding: 0.65rem;
+        border: 1px solid #d1d5db;
+        border-radius: 12px;
+        font-size: 0.9rem;
+
+        &:focus {
+          outline: none;
+          border-color: #2563eb;
+          box-shadow: 0 0 0 1px #2563eb;
+        }
+      }
+
+      &.password-group {
+        display: flex;
+        flex-direction: column;
+
+        .forgot-link {
+          position: absolute;
+          right: 0;
+          top: 0;
+          font-size: 12px;
+          font-weight: 400;
+          line-height: 140%;
+          text-decoration: underline;
+        }
+
+        .advice {
+            display: inline;
+            margin-top: 3px;
+            
+            span {
+                margin-left: 0.5rem;
+                font-weight: 400;
+                font-size: 12px;
+                line-height: 140%;
+                letter-spacing: 0%;
+            }
+
+            img {
+                position: relative;
+                top: 4px;
+            }
+            
+        }
+      }
+    }
+
+    .btn-primary {
+      background-color: #335CFF;
+      color: white;
+      width: 444px !important;
+      padding: 0.7rem;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      margin-top: 0.5rem;
+
+      &:disabled {
+        cursor: not-allowed;
+      }
+    }
+  }
+
+  .divider {
+    color: #9ca3af;
+    margin: 1rem auto;
+    width: 44px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .divider-label  {
+    margin: 1rem auto;
+  }
+
+  .btn-google {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    border: 1px solid #CACFDD;
+    background: white;
+    padding: 16px 12px;
+    width: 444px;
+    height: 48px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 0.5px;
+    margin: auto;
+  }
+
+  .footer {
+    margin-top: 1.5rem;
+  }
+
+  .link-button {
+    background: none;
+    border: none;
+    text-decoration: underline;
+    cursor: pointer;
+    padding: 0;
+    font: inherit;
+    margin-left: 0.25rem;
+    text-decoration: none;
+    font-weight: 500;
+  }
+}

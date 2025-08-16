@@ -1,0 +1,36 @@
+.note-actions {
+  width: 258px;
+  padding: 20px;
+}
+
+.note-actions button {
+  display: block;
+  text-align: left;
+  justify-items: center;
+  width: 242px;
+  height: 44px;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  border: 1px solid #CACFDD;
+  cursor: pointer;
+  background-color: white;
+}
+
+.note-actions button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 242px;
+  height: 44px;
+  padding: 12px 16px;
+  border: 1px solid #CACFDD;
+  border-radius: 6px;
+  background-color: white;
+  cursor: pointer;
+}
+
+.note-actions button img {
+  width: 16px;
+  height: 16px;
+}

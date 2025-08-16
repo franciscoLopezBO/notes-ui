@@ -1,0 +1,43 @@
+<div class="auth-card">
+  <div class="logo" *ngIf="logoUrl">
+    <img [src]="logoUrl" alt="Notes App" />
+  </div>
+
+  <span class="text-preset-1 neutral-950">{{ title }}</span>
+  <p class="text-preset-5 neutral-600">{{ subtitle }}</p>
+
+  <form [formGroup]="authForm" (ngSubmit)="onSubmit()">
+    <div class="form-group">
+      <label class="text-preset-4 neutral-950">Email Address</label>
+      <input type="email" placeholder="email@example.com" formControlName="email" />
+    </div>
+
+    <div class="form-group password-group">
+      <label class="text-preset-4 neutral-950">Password</label>
+      <button *ngIf="!isSignup" type="button" class="link-button forgot-link neutral-600">Forgot</button>
+      <input type="password" formControlName="password" />
+      <div *ngIf="isSignup" class="advice neutral-600">
+        <img [src]="infoUrl" alt="Info" />
+        <span>At least 8 characters</span>
+      </div>
+    </div>
+
+    <button type="submit" class="btn-primary text-preset-3" [disabled]="authForm.invalid">
+      {{ submitLabel }}
+    </button>
+  </form>
+
+  <div class="divider"></div>
+
+  <div class="divider-label text-preset-4 neutral-600">Or log in with:</div>
+
+  <button class="btn-google neutral-950" type="button" (click)="googleLogin.emit()">
+    <img [src]="logoGoogleUrl" alt="Google" />
+    Google
+  </button>
+
+  <div class="footer text-preset-5 neutral-600">
+    {{ footerText }}
+    <button type="button" class="link-button neutral-950" (click)="footerAction.emit()">{{ footerActionLabel }}</button>
+  </div>
+</div>

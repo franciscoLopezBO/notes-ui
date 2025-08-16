@@ -1,0 +1,13 @@
+.notes-layout {
+  display: flex;
+  height: calc(100vh - 50px);
+}
+
+.app-layout {
+  display: flex;
+}
+
+.content {
+  margin-left: 272px;
+  flex: 1;
+}

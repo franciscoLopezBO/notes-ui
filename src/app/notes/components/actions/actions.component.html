@@ -1,0 +1,5 @@
+<div class="note-actions text-preset-4">
+  <button *ngIf="!isArchived" (click)="archive.emit()"><img [src]="archiveIconUrl" alt="Archive" />Archive Note</button>
+  <button *ngIf="isArchived" (click)="restore.emit()"><img [src]="restoreIconUrl" alt="Restore" />Restore Note</button>
+  <button (click)="delete.emit()"><img [src]="deleteIconUrl" alt="Delete" />Delete Note</button>
+</div>

@@ -1,0 +1,12 @@
+<div class="content">
+  <app-form
+    title="Welcome to Note"
+    subtitle="Please log in to continue"
+    submitLabel="Login"
+    footerText="No account yet?"
+    footerActionLabel="Sign Up"
+    (formSubmit)="onLogin($event)"
+    (googleLogin)="onGoogleLogin()"
+    (footerAction)="onSignUpRedirect()">
+  </app-form>
+</div>

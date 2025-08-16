@@ -1,0 +1,7 @@
+.content {
+    background-color: #F3F5F8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}

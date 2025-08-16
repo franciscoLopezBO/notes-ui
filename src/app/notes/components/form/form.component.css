@@ -1,0 +1,92 @@
+.note-form {
+  flex: 1;
+  padding: 20px 24px;
+  max-width: 540px;
+  height: 100vh;
+  border-right: 1px solid #E0E4EA;
+}
+
+input:focus {
+  outline: none;
+  box-shadow: none;
+  border: none;
+}
+
+textarea:focus {
+  outline: none;
+  box-shadow: none;
+  border: none;
+}
+
+
+.title {
+  width: 540px !important;
+  height: 29px !important;
+}
+
+.note-form input[type="text"] {
+  width: 417px;
+  height: 18px;
+  padding: 8px;
+  border: none;
+}
+
+.note-details {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.input {
+  display: inline;
+
+  img {
+    position: relative;
+    top: 7px;
+  }
+
+  label {
+    padding-left: 5px;
+    margin-bottom: 5px;
+
+  }
+}
+
+.divider {
+  color: #9ca3af;
+  margin: 1rem auto;
+  width: 540px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+textarea {
+  width: 538px;
+  height: 300px;
+  border: none;
+  border-radius: 6px;
+  resize: none;
+}
+
+.form-actions {
+  margin-top: 12px;
+}
+
+.form-actions button {
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  margin-right: 8px;
+  height: 41px;
+}
+
+.form-actions button:first-child {
+  width: 99px;
+  background-color: #335CFF;
+  color: white;
+}
+
+.form-actions button:last-child {
+  width: 78px;
+  background-color: #F3F5F8;
+}

@@ -4,7 +4,8 @@ export interface Note {
   id: string;
   title: string;
   tags: string[];
-  date: string;
+  content: string;
+  lastEdited: string;
 }
 
 @Component({

@@ -9,24 +9,24 @@ import { NotesService } from '../../services/notes.service';
 })
 export class AllNotesComponent implements OnInit {
   notes: Note[] = [
-    { id: '1', title: 'Japan Travel Planning', tags: ['Travel', 'Personal'], date: '28 Oct 2024' },
-    { id: '2', title: 'Favorite Pasta Recipes', tags: ['Cooking', 'Recipes'], date: '27 Oct 2024' },
-    { id: '3', title: 'Weekly Workout Plan', tags: ['Dev', 'React'], date: '25 Oct 2024' },
-    { id: '4', title: 'Meal Prep Ideas', tags: ['Cooking', 'Health', 'Recipes'], date: '12 Oct 2024' },
-    { id: '5', title: 'Reading List', tags: ['Personal', 'Dev'], date: '05 Oct 2024' }
+    { id: '1', title: 'Japan Travel Planning', tags: ['Travel', 'Personal'], content:'To do', lastEdited: '28 Oct 2024' },
+    { id: '2', title: 'Favorite Pasta Recipes', tags: ['Cooking', 'Recipes'], content:'Lasaña', lastEdited: '27 Oct 2024' },
+    { id: '3', title: 'Weekly Workout Plan', tags: ['Dev', 'React'], content:'Get up at 7:00 AM', lastEdited: '25 Oct 2024' },
+    { id: '4', title: 'Meal Prep Ideas', tags: ['Cooking', 'Health', 'Recipes'], content:'', lastEdited: '12 Oct 2024' },
+    { id: '5', title: 'Reading List', tags: ['Personal', 'Dev'], content:'', lastEdited: '05 Oct 2024' }
   ];
 
   emptySelectNote = {
     title : '',
     content : '',
     lastEdited : '',
-    tags : []
+    tags : [],
   }
 
   filteredNotes: Note[] = [...this.notes];
   selectedNoteId: string | null = null;
 
-  selectedNote: { title: string; tags: string[]; content: string; lastEdited: string } = this.emptySelectNote;
+  selectedNote: { title: string; tags: string[]; content: string; lastEdited: string } = {...this.emptySelectNote};
 
   constructor(private notesService: NotesService) {}
 
@@ -59,20 +59,15 @@ export class AllNotesComponent implements OnInit {
       this.selectedNote = {
         title: note.title,
         tags: [...note.tags],
-        content: '',
-        lastEdited: note.date
+        content: note.content,
+        lastEdited: note.lastEdited
       };
     }
   }
 
   onCreateNote() {
     this.selectedNoteId = null;
-    this.selectedNote = {
-      title: '',
-      tags: [],
-      content: '',
-      lastEdited: ''
-    };
+    this.selectedNote = {...this.emptySelectNote};
   }
 
   onSaveNote() {
@@ -83,26 +78,27 @@ export class AllNotesComponent implements OnInit {
           ...this.notes[index],
           title: this.selectedNote.title,
           tags: [...this.selectedNote.tags],
-          date: new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' })
+          lastEdited: new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' })
         };
       }
     } else if (this.selectedNote) {
       const newNote: Note = {
         id: (this.notes.length + 1).toString(),
         title: this.selectedNote.title,
+        content: this.selectedNote.content,
         tags: [...this.selectedNote.tags],
-        date: new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' })
+        lastEdited: new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' })
       };
       this.notes.unshift(newNote);
     }
     this.filteredNotes = [...this.notes];
     this.selectedNoteId = null;
-    this.selectedNote = this.emptySelectNote;
+    this.selectedNote = {...this.emptySelectNote};
   }
 
   onCancelEdit() {
     this.selectedNoteId = null;
-    this.selectedNote = this.emptySelectNote;
+    this.selectedNote = {...this.emptySelectNote};
   }
 
   onArchiveNote() {
@@ -110,7 +106,7 @@ export class AllNotesComponent implements OnInit {
     this.notes = this.notes.filter(n => n.id !== this.selectedNoteId);
     this.filteredNotes = [...this.notes];
     this.selectedNoteId = null;
-    this.selectedNote = this.emptySelectNote;
+    this.selectedNote = {...this.emptySelectNote};
   }
 
   onDeleteNote() {
@@ -118,6 +114,6 @@ export class AllNotesComponent implements OnInit {
     this.notes = this.notes.filter(n => n.id !== this.selectedNoteId);
     this.filteredNotes = [...this.notes];
     this.selectedNoteId = null;
-    this.selectedNote = this.emptySelectNote;
+    this.selectedNote = {...this.emptySelectNote};
   }
 }

@@ -34,7 +34,7 @@ export class FormComponent {
   }
 
   onLastEditedInput(value: string) {
-    this.contentChange.emit(value);
+    this.lastEditedChange.emit(value);
   }
 
   @Output() save = new EventEmitter<void>();

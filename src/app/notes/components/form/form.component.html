@@ -13,7 +13,7 @@
         <div class="input">
             <img [src]="clockIconUrl" alt="Last Edited" />
             <label class="text-preset-5 neutral-700">Last Edited:</label>
-            <input class="text-preset-5 neutral-400" type="text" [value]="lastEdited" #lastEdited (input)="onLastEditedInput(lastEdited.value)"
+            <input class="text-preset-5 neutral-400" type="text" [value]="lastEdited" #lastEditedInput (input)="onLastEditedInput(lastEditedInput.value)"
                 placeholder="Not yet saved" />
         </div>
     </div>

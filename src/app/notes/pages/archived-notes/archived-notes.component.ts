@@ -8,9 +8,9 @@ import { Note } from '../../components/panel/panel.component';
 })
 export class ArchivedNotesComponent {
   archivedNotes: Note[] = [
-    { id: '1', title: 'TypeScript Migration Guide', tags: ['Dev', 'React', 'TypeScript'], date: '26 Oct 2024' },
-    { id: '2', title: 'Gift Ideas', tags: ['Personal', 'Shopping'], date: '20 Oct 2024' },
-    { id: '3', title: 'React Component Library', tags: ['Dev', 'React'], date: '15 Oct 2024' }
+    { id: '1', title: 'TypeScript Migration Guide', tags: ['Dev', 'React', 'TypeScript'], content: '', lastEdited: '26 Oct 2024' },
+    { id: '2', title: 'Gift Ideas', tags: ['Personal', 'Shopping'], content: '', lastEdited: '20 Oct 2024' },
+    { id: '3', title: 'React Component Library', tags: ['Dev', 'React'], content: '', lastEdited: '15 Oct 2024' }
   ];
 
   filteredNotes: Note[] = [...this.archivedNotes];
@@ -33,7 +33,7 @@ export class ArchivedNotesComponent {
         title: note.title,
         tags: [...note.tags],
         content: '',
-        lastEdited: note.date
+        lastEdited: note.lastEdited
       };
     }
   }
@@ -46,7 +46,7 @@ export class ArchivedNotesComponent {
           ...this.archivedNotes[index],
           title: this.selectedNote.title,
           tags: [...this.selectedNote.tags],
-          date: new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' })
+          lastEdited: new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' })
         };
       }
     }

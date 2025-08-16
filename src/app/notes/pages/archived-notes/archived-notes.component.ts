@@ -8,9 +8,9 @@ import { Note } from '../../components/panel/panel.component';
 })
 export class ArchivedNotesComponent {
   archivedNotes: Note[] = [
-    { id: '1', title: 'TypeScript Migration Guide', tags: ['Dev', 'React', 'TypeScript'], content: '', lastEdited: '26 Oct 2024' },
-    { id: '2', title: 'Gift Ideas', tags: ['Personal', 'Shopping'], content: '', lastEdited: '20 Oct 2024' },
-    { id: '3', title: 'React Component Library', tags: ['Dev', 'React'], content: '', lastEdited: '15 Oct 2024' }
+    { id: '1', title: 'TypeScript Migration Guide', tags: ['Dev', 'React', 'TypeScript'], content: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit dolor possimus tenetur iusto nesciunt labore corrupti eos repellat laudantium! Aut, hic excepturi? Officiis illum quisquam non optio qui, quis repellat.', lastEdited: '26 Oct 2024' },
+    { id: '2', title: 'Gift Ideas', tags: ['Personal', 'Shopping'], content: 'Odit dolor possimus tenetur iusto nesciunt labore corrupti eos repellat laudantium! Aut, hic excepturi? Officiis illum quisquam non optio qui, quis repellat.', lastEdited: '20 Oct 2024' },
+    { id: '3', title: 'React Component Library', tags: ['Dev', 'React'], content: 'Aut, hic excepturi? Officiis illum quisquam non optio qui, quis repellat.', lastEdited: '15 Oct 2024' }
   ];
 
   filteredNotes: Note[] = [...this.archivedNotes];
@@ -32,7 +32,7 @@ export class ArchivedNotesComponent {
       this.selectedNote = {
         title: note.title,
         tags: [...note.tags],
-        content: '',
+        content: note.content,
         lastEdited: note.lastEdited
       };
     }

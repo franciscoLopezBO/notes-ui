@@ -9,11 +9,11 @@ import { NotesService } from '../../services/notes.service';
 })
 export class AllNotesComponent implements OnInit {
   notes: Note[] = [
-    { id: '1', title: 'Japan Travel Planning', tags: ['Travel', 'Personal'], content:'To do', lastEdited: '28 Oct 2024' },
-    { id: '2', title: 'Favorite Pasta Recipes', tags: ['Cooking', 'Recipes'], content:'Lasaña', lastEdited: '27 Oct 2024' },
-    { id: '3', title: 'Weekly Workout Plan', tags: ['Dev', 'React'], content:'Get up at 7:00 AM', lastEdited: '25 Oct 2024' },
-    { id: '4', title: 'Meal Prep Ideas', tags: ['Cooking', 'Health', 'Recipes'], content:'', lastEdited: '12 Oct 2024' },
-    { id: '5', title: 'Reading List', tags: ['Personal', 'Dev'], content:'', lastEdited: '05 Oct 2024' }
+    { id: '1', title: 'Japan Travel Planning', tags: ['Travel', 'Personal'], content:'Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit dolor possimus tenetur iusto nesciunt labore corrupti eos repellat laudantium! Aut, hic excepturi? Officiis illum quisquam non optio qui, quis repellat.', lastEdited: '28 Oct 2024' },
+    { id: '2', title: 'Favorite Pasta Recipes', tags: ['Cooking', 'Recipes'], content:'Odit dolor possimus tenetur iusto nesciunt labore corrupti eos repellat laudantium! Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit dolor possimus tenetur iusto nesciunt labore corrupti eos repellat laudantium! Aut, hic excepturi? Officiis illum quisquam non optio qui, quis repellat.', lastEdited: '27 Oct 2024' },
+    { id: '3', title: 'Weekly Workout Plan', tags: ['Dev', 'React'], content:'Aut, hic excepturi? Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit dolor possimus tenetur iusto nesciunt labore corrupti eos repellat laudantium! Aut, hic excepturi? Officiis illum quisquam non optio qui, quis repellat.', lastEdited: '25 Oct 2024' },
+    { id: '4', title: 'Meal Prep Ideas', tags: ['Cooking', 'Health', 'Recipes'], content:'Officiis illum quisquam non optio qui, quis repellat. Odit dolor possimus tenetur iusto nesciunt labore corrupti eos repellat laudantium! Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit dolor possimus tenetur iusto nesciunt labore corrupti eos repellat laudantium! Aut, hic excepturi?', lastEdited: '12 Oct 2024' },
+    { id: '5', title: 'Reading List', tags: ['Personal', 'Dev'], content:'Labore corrupti eos repellat laudantium! Officiis illum quisquam non optio qui, quis repellat.', lastEdited: '05 Oct 2024' }
   ];
 
   emptySelectNote = {

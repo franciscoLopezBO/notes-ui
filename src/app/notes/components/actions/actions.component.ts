@@ -8,7 +8,7 @@ import { Component, EventEmitter, Input, Output } from '@angular/core';
 export class ActionsComponent {
   archiveIconUrl : string = 'assets/Archive.png';
   deleteIconUrl : string = 'assets/Delete.png';
-  restoreIconUrl : string = 'assets/Refres.png';
+  restoreIconUrl : string = 'assets/Refresh.png';
 
   @Input() isArchived = false;
   @Output() archive = new EventEmitter<void>();
